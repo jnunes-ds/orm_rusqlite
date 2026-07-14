@@ -1,0 +1,5 @@
+CREATE TABLE clients (
+    id INTEGER PRIMARY KEY,
+    name VARCHAR(150) NOT NULL,
+    phone VARCHAR(15) NOT NULL
+);
